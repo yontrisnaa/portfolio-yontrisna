@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-07-17T10:51:02.132092",
+  "project": ".",
+  "summary": {
+    "total": 7,
+    "passed": 3,
+    "failed": 4,
+    "skipped": 0
+  },
+  "gates": [
+    {
+      "gate": 1,
+      "name": "Anti AI Slop",
+      "result": "FAILED",
+      "details": {
+        "output": "\n============================================================\n\ud83d\udee1\ufe0f  GATE 1: ANTI AI SLOP DETECTION\n============================================================\n\n\u26a0\ufe0f  WARNING - Found 2 high issues (non-blocking)\n\n\u26a0\ufe0f [HIGH] generic_card_grid\n   File: style.css\n   Line: 362\n   Code: grid-template-columns: repeat(3, 1fr);\n\n\u26a0\ufe0f [HIGH] generic_card_grid\n   File: style.css\n   Line: 362\n   Code: grid-template-columns: repeat(3, 1fr);\n\n============================================================\n"
+      }
+    },
+    {
+      "gate": 2,
+      "name": "Spacing Grid",
+      "result": "FAILED",
+      "details": {
+        "output": "\n============================================================\n\ud83d\udcd0 GATE 2: SPACING GRID AUDIT\n============================================================\n\nGrid size: 4px\n\n\u26a0\ufe0f  WARNING - Found 4 spacing issues\n\n\u26a0\ufe0f  [top] 1px solid var(--color-border)\n   File: style.css\n   Line: 311\n   Expected: 1.0px \u2192 nearest: 0px or 4px\n\n\u26a0\ufe0f  [top] 1px solid var(--color-border)\n   File: style.css\n   Line: 365\n   Expected: 1.0px \u2192 nearest: 0px or 4px\n\n\u26a0\ufe0f  [bottom] 1px solid var(--color-border)\n   File: style.css\n   "
+      }
+    },
+    {
+      "gate": 3,
+      "name": "Typography",
+      "result": "FAILED",
+      "details": {
+        "output": "\n============================================================\n\ud83d\udd24 GATE 3: TYPOGRAPHY AUDIT\n============================================================\n\n\u26a0\ufe0f  WARNING - Found 0 high issues\n\n\u26a0\ufe0f [tight_line_height]\n   Line: 126\n   Line height 1.1 is below minimum (1.4)\n\n\u26a0\ufe0f [tight_line_height]\n   Line: 238\n   Line height 1.0 is below minimum (1.4)\n\n\u26a0\ufe0f [too_many_weights]\n   Too many font weights: 6 (recommended: max 4)\n\n============================================================\n"
+      }
+    },
+    {
+      "gate": 4,
+      "name": "Color Contrast",
+      "result": "PASSED",
+      "details": {}
+    },
+    {
+      "gate": 5,
+      "name": "Accessibility",
+      "result": "PASSED",
+      "details": {}
+    },
+    {
+      "gate": 6,
+      "name": "Uniqueness",
+      "result": "FAILED",
+      "details": {
+        "output": "\n============================================================\n\ud83c\udfaf GATE 6: STYLE UNIQUENESS SCORE\n============================================================\n\nThreshold: 65/100 (score > 65 = BLOCKED)\n\n\u274c FAILED - Average score: 15.0/100 (too generic)\n\n\u274c index.html: 0.0/100\n   - generic_hero: 1 matches (weight: 15)\n   - generic_hero: 11 matches (weight: 15)\n   - navbar_traditional: 1 matches (weight: 5)\n   - navbar_traditional: 3 matches (weight: 5)\n   - footer_standard: 1 matches (weight: 5)\n\n\u274c sty"
+      }
+    },
+    {
+      "gate": 7,
+      "name": "Beauty Score",
+      "result": "PASSED",
+      "details": {}
+    }
+  ]
+}
